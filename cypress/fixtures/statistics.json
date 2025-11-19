@@ -1,0 +1,20 @@
+{
+  "statistics": [
+    {
+      "label": "Projects Delivered",
+      "value": "200+",
+      "selector": "[data-stat='projects']"
+    },
+    {
+      "label": "Happy Clients",
+      "value": "150+",
+      "selector": "[data-stat='clients']"
+    },
+    {
+      "label": "Team Members",
+      "value": "50+",
+      "selector": "[data-stat='team']"
+    }
+  ]
+}
+

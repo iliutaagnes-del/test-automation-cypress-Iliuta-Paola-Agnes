@@ -1,0 +1,22 @@
+{
+  "name": "cypress-test-automation",
+  "version": "1.0.0",
+  "description": "Cypress test automation project for airportlabs.com and shopping site",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  },
+  "main": "cypress.config.js",
+  "type": "commonjs"
+}

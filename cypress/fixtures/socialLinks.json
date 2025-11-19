@@ -1,0 +1,20 @@
+{
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "domain": "linkedin.com",
+      "selector": "a[href*='linkedin']"
+    },
+    {
+      "platform": "Facebook",
+      "domain": "facebook.com",
+      "selector": "a[href*='facebook']"
+    },
+    {
+      "platform": "Twitter",
+      "domain": "twitter.com",
+      "selector": "a[href*='twitter']"
+    }
+  ]
+}
+
